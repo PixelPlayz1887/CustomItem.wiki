@@ -1,12 +1,12 @@
 # Permissions
 ***
 ### customitem
-> customitem
+> **Permission - `customitem`**
 ### help
-> customitem
+> **Permission - `customitem`**
 ### reload
-> customitem.reload
+> **Permission - `customitem.reload`**
 ### give
-> customitem.give
+> **Permission - `customitem.give`**
 ### giveall
-> customitem.giveall
+> **Permission - `customitem.giveall`**
