@@ -5,8 +5,4 @@
 
 **[Permissions](https://github.com/PixelPlayz1887/CustomItem/wiki/Permissions)**
 
-**Configuration**
-
-**Features**
-
-**License**
+**[Features](https://github.com/PixelPlayz1887/CustomItem/wiki/Features)**
