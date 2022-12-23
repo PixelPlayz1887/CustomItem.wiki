@@ -1,11 +1,9 @@
 # PixelPlayz - CustomItem
 ***
 ## Index
-**Changelogs**
+**[Commands](https://github.com/PixelPlayz1887/CustomItem/wiki/Commands)**
 
-**Commands**
-
-**Permissions**
+**[Permissions](https://github.com/PixelPlayz1887/CustomItem/wiki/Permissions)**
 
 **Configuration**
 
