@@ -2,11 +2,11 @@
 ***
 ## All commands start with `customitem`
 
-### help
+- ### help
 > Display The Help Menu
-### reload
+- ### reload
 > Reload The Plugin
-### give
+- ### give
 > Give all items from the config to a specific player
-### giveall
+- ### giveall
 > Give all items from the config to all players
