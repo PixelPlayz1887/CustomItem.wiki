@@ -7,16 +7,16 @@
 - ### help
 > **Display the help menu**
 
-> **Usage: /customitem help**
+> **Usage: `/customitem help`**
 - ### reload
 > **Reload the plugin**
 
-> **Usage: /customitem reload**
+> **Usage: `/customitem reload`**
 - ### give
 > **Give all items from the config to a specific player**
 
-> **Usage: /customitem give <player>**
+> **Usage: `/customitem give <player>`**
 - ### giveall
 > **Give all items from the config to all players**
 
-> **Usage: /customitem giveall**
+> **Usage: `/customitem giveall`**
