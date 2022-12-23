@@ -1,4 +1,4 @@
-C<world:
+`world:
   enabled: "false" # If The Custom Item Is Given To A Player Joining a Specific World
   name: "world" # Name Of The World
 
@@ -13,4 +13,4 @@ item1:
     - "&fClick To"
     - "&lOpen"
   # - "You Can Add More Lines Like This If You Want"
-  Command: "say hi" # The Command To Be Executed Without " / ">
+  Command: "say hi" # The Command To Be Executed Without " / "`
