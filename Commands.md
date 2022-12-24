@@ -13,7 +13,7 @@
 
 > **Usage: `/customitem reload`**
 - ### send
-> **Send s specific player a color coded message**
+> **Send a specific player a color coded message**
 
 > **Usage: `/customitem send <player> <message>`**
 - ### give
