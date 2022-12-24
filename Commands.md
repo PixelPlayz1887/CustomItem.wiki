@@ -12,6 +12,10 @@
 > **Reload the plugin**
 
 > **Usage: `/customitem reload`**
+- ### send
+> **Send s specific player a color coded message**
+
+> **Usage: `/customitem send <player> <message>`**
 - ### give
 > **Give all items from the config to a specific player**
 
