@@ -1,12 +1,14 @@
 # Permissions
 ***
-### hideplayer
-> **Permission - `hideplayer`**
+### customitem
+> **Permission - `customitem`**
 ### help
-> **Permission - `hideplayer`**
+> **Permission - `customitem`**
 ### reload
-> **Permission - `hideplayer.reload`**
-### hide
-> **Permission - `hideplayer.hide`**
-### show
-> **Permission - `hideplayer.show`**
+> **Permission - `customitem.reload`**
+### send
+> **Permission - `customitem.send`**
+### give
+> **Permission - `customitem.give`**
+### giveall
+> **Permission - `customitem.giveall`**
