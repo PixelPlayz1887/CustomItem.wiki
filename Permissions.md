@@ -4,6 +4,8 @@
 > **Permission - `customitem`**
 ### help
 > **Permission - `customitem`**
+### dropitem
+> **Permission - `customitem.dropitem`**
 ### reload
 > **Permission - `customitem.reload`**
 ### send
